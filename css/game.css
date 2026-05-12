@@ -1,0 +1,216 @@
+/* ── Reset & Base ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 110%; } /* +10% base */
+
+body {
+  background: var(--game-bg);
+  color: var(--game-text);
+  font-family: 'Orbitron', monospace;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.hidden { display: none !important; }
+
+/* ── Header ───────────────────────────────────────────────────────────── */
+.hdr {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 16px 12px;
+}
+
+.hdr-logo {
+  font-size: 1.87rem;    /* 1.7rem × 1.1 */
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: var(--game-primary);
+  text-shadow: 0 0 18px var(--game-shadow);
+}
+
+.hdr-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+.hdr-btn {
+  background: var(--game-surface2);
+  color: var(--game-text);
+  border: 1.5px solid var(--game-primary);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.715rem;   /* 0.65rem × 1.1 */
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+.hdr-btn:hover { background: var(--game-primary); color: #fff; }
+.hdr-btn.muted { opacity: 0.45; }
+
+/* ── Game Layout ──────────────────────────────────────────────────────── */
+#app {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 10px 16px 32px;
+}
+
+canvas#board {
+  background: var(--game-canvas-bg);
+  border: 2px solid var(--game-primary);
+  border-radius: 6px;
+  box-shadow: 0 0 30px var(--game-shadow);
+  display: block;
+  flex-shrink: 0;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────────────────── */
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 136px;
+}
+
+.panel {
+  background: var(--game-surface);
+  border: 1.5px solid var(--game-primary);
+  border-radius: 8px;
+  padding: 14px 16px;
+  text-align: center;
+  box-shadow: 0 2px 12px var(--game-shadow);
+}
+
+.panel-label {
+  font-size: 0.66rem;    /* 0.6rem × 1.1 */
+  color: var(--game-muted);
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.panel-value {
+  font-size: 1.54rem;    /* 1.4rem × 1.1 */
+  font-weight: 700;
+  color: var(--game-primary);
+}
+
+canvas#next {
+  border-radius: 4px;
+  margin-top: 6px;
+}
+
+#game-controls {
+  background: var(--game-surface);
+  border: 1.5px solid var(--game-primary);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.605rem;   /* 0.55rem × 1.1 */
+  color: var(--game-muted);
+  line-height: 1.9;
+  letter-spacing: 1px;
+}
+#game-controls strong {
+  color: var(--game-text);
+  display: block;
+  margin-bottom: 4px;
+  letter-spacing: 2px;
+}
+
+/* ── Game Over Overlay ────────────────────────────────────────────────── */
+#overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+#overlayBox {
+  background: var(--game-surface);
+  border: 2px solid var(--game-primary);
+  border-radius: 12px;
+  padding: 36px 44px;
+  text-align: center;
+  box-shadow: 0 0 40px var(--game-shadow);
+}
+
+#overlayTitle {
+  font-size: 1.76rem;    /* 1.6rem × 1.1 */
+  font-weight: 900;
+  color: var(--game-primary);
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+#overlayScore {
+  font-size: 0.935rem;   /* 0.85rem × 1.1 */
+  color: var(--game-muted);
+  margin-bottom: 24px;
+  letter-spacing: 2px;
+}
+
+.overlay-btns { display: flex; gap: 12px; justify-content: center; }
+
+.ov-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.88rem;    /* 0.8rem × 1.1 */
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  background: var(--game-primary);
+  color: #fff;
+}
+.ov-btn.secondary {
+  background: var(--game-surface2);
+  color: var(--game-text);
+  border: 1.5px solid var(--game-primary);
+}
+.ov-btn:hover { opacity: 0.82; }
+
+/* ── Responsive ───────────────────────────────────────────────────────── */
+@media (max-width: 520px) {
+  .hdr { padding: 14px 12px 10px; }
+  .hdr-logo { font-size: 1.4rem; letter-spacing: 4px; }
+
+  #app {
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 12px 24px;
+    gap: 12px;
+  }
+
+  #sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    min-width: unset;
+    width: 300px;
+    gap: 8px;
+  }
+
+  .panel { flex: 1 1 80px; padding: 10px 8px; }
+  .panel-label { letter-spacing: 1px; }
+  .panel-value { font-size: 1.21rem; }
+
+  #game-controls { width: 300px; }
+
+  #overlayBox { padding: 28px 24px; margin: 0 16px; }
+  .overlay-btns { flex-direction: column; }
+}
+
+@media (max-width: 360px) {
+  canvas#board { transform-origin: top center; transform: scale(0.9); }
+  #game-controls { width: 270px; }
+}

@@ -1,0 +1,98 @@
+/* ── Material Design 3 Color System ───────────────────────────────────────
+   Dark (default) */
+:root {
+  --md-primary:                   #D0BCFF;
+  --md-on-primary:                #381E72;
+  --md-primary-container:         #4F378B;
+  --md-on-primary-container:      #EADDFF;
+
+  --md-secondary:                 #CCC2DC;
+  --md-on-secondary:              #332D41;
+  --md-secondary-container:       #4A4458;
+  --md-on-secondary-container:    #E8DEF8;
+
+  --md-background:                #1C1B1F;
+  --md-on-background:             #E6E1E5;
+  --md-surface:                   #1C1B1F;
+  --md-surface-container-lowest:  #0F0D13;
+  --md-surface-container-low:     #1D1B20;
+  --md-surface-container:         #211F26;
+  --md-surface-container-high:    #2B2930;
+  --md-surface-container-highest: #36343B;
+  --md-on-surface:                #E6E1E5;
+  --md-on-surface-variant:        #CAC4D0;
+
+  --md-outline:                   #938F99;
+  --md-outline-variant:           #49454F;
+
+  /* Elevation */
+  --md-elev-1: 0 1px 2px rgba(0,0,0,.3), 0 1px 3px 1px rgba(0,0,0,.15);
+  --md-elev-2: 0 1px 2px rgba(0,0,0,.3), 0 2px 6px 2px rgba(0,0,0,.15);
+  --md-elev-3: 0 1px 3px rgba(0,0,0,.3), 0 4px 8px 3px rgba(0,0,0,.15);
+
+  /* Shape */
+  --md-shape-xs:   4px;
+  --md-shape-sm:   8px;
+  --md-shape-md:   12px;
+  --md-shape-lg:   16px;
+  --md-shape-xl:   28px;
+  --md-shape-full: 9999px;
+
+  /* Motion */
+  --md-dur:  200ms;
+  --md-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* ── Game-specific tokens (keeps original red/pink scheme) ── */
+  --game-primary:    #e94560;
+  --game-bg:         #1a1a2e;
+  --game-surface:    #16213e;
+  --game-surface2:   #0f3460;
+  --game-text:       #eaeaea;
+  --game-muted:      #a0a0b0;
+  --game-canvas-bg:  #0d0d1a;
+  --game-shadow:     rgba(233,69,96,0.3);
+  --game-key-bg:     #0f3460;
+  --game-key-shadow: rgba(233,69,96,0.5);
+}
+
+/* Light override */
+body.light {
+  --md-primary:                   #6750A4;
+  --md-on-primary:                #FFFFFF;
+  --md-primary-container:         #EADDFF;
+  --md-on-primary-container:      #21005D;
+
+  --md-secondary:                 #625B71;
+  --md-on-secondary:              #FFFFFF;
+  --md-secondary-container:       #E8DEF8;
+  --md-on-secondary-container:    #1E192B;
+
+  --md-background:                #FFFBFE;
+  --md-on-background:             #1C1B1F;
+  --md-surface:                   #FFFBFE;
+  --md-surface-container-lowest:  #FFFFFF;
+  --md-surface-container-low:     #F7F2FA;
+  --md-surface-container:         #F3EDF7;
+  --md-surface-container-high:    #ECE6F0;
+  --md-surface-container-highest: #E6E0E9;
+  --md-on-surface:                #1C1B1F;
+  --md-on-surface-variant:        #49454F;
+
+  --md-outline:                   #79747E;
+  --md-outline-variant:           #CAC4D0;
+
+  --md-elev-1: 0 1px 2px rgba(0,0,0,.12), 0 1px 3px 1px rgba(0,0,0,.06);
+  --md-elev-2: 0 1px 2px rgba(0,0,0,.12), 0 2px 6px 2px rgba(0,0,0,.06);
+  --md-elev-3: 0 1px 3px rgba(0,0,0,.12), 0 4px 8px 3px rgba(0,0,0,.06);
+
+  --game-primary:    #4361ee;
+  --game-bg:         #f0f2f5;
+  --game-surface:    #ffffff;
+  --game-surface2:   #e8eaf0;
+  --game-text:       #1a1a2e;
+  --game-muted:      #555577;
+  --game-canvas-bg:  #dde1ec;
+  --game-shadow:     rgba(67,97,238,0.25);
+  --game-key-bg:     #e8eaf0;
+  --game-key-shadow: rgba(67,97,238,0.4);
+}

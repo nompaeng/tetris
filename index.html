@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris – Play Now</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <!-- Top App Bar -->
+  <header class="top-app-bar">
+    <span class="app-bar-logo">TETRIS</span>
+    <div class="app-bar-actions">
+      <button class="icon-btn theme-btn" title="Light mode" aria-label="Switch to light mode">☀</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-eyebrow">Classic Block Puzzle Game</p>
+      <h1 class="hero-title">TETRIS</h1>
+      <p class="hero-body">
+        블록을 쌓고, 라인을 지우고, 최고 점수를 노려라.<br>
+        클래식 테트리스를 브라우저에서 바로 즐기세요.
+      </p>
+      <button class="filled-btn" id="startBtn">
+        <span class="btn-icon">▶</span>START GAME
+      </button>
+    </section>
+
+    <!-- How to Play -->
+    <section class="content-section">
+      <h2 class="section-title">HOW TO PLAY</h2>
+      <div class="md-card elevated-card">
+        <div class="controls-grid">
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys">
+              <kbd class="key">←</kbd>
+              <kbd class="key">→</kbd>
+            </div>
+            <span class="ctrl-label">좌우 이동</span>
+          </div>
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd class="key">↑</kbd></div>
+            <span class="ctrl-label">블록 회전</span>
+          </div>
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd class="key">↓</kbd></div>
+            <span class="ctrl-label">빠르게 내리기</span>
+          </div>
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd class="key wide">SPACE</kbd></div>
+            <span class="ctrl-label">즉시 낙하</span>
+          </div>
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd class="key">P</kbd></div>
+            <span class="ctrl-label">일시정지</span>
+          </div>
+
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd class="key">M</kbd></div>
+            <span class="ctrl-label">음악 ON / OFF</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="content-section">
+      <h2 class="section-title">FEATURES</h2>
+      <div class="features-grid">
+
+        <div class="md-card feat-card">
+          <div class="feat-icon-wrap">🏆</div>
+          <div class="feat-content">
+            <div class="feat-title">점수 시스템</div>
+            <p class="feat-body-text">
+              1줄 100점 ~ 4줄 동시 클리어 800점.<br>
+              레벨이 높을수록 배점 증가.
+            </p>
+          </div>
+        </div>
+
+        <div class="md-card feat-card">
+          <div class="feat-icon-wrap">📈</div>
+          <div class="feat-content">
+            <div class="feat-title">10단계 레벨</div>
+            <p class="feat-body-text">
+              10줄마다 레벨업.<br>
+              블록 낙하 속도가 점점 빨라집니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="md-card feat-card">
+          <div class="feat-icon-wrap">👻</div>
+          <div class="feat-content">
+            <div class="feat-title">고스트 피스</div>
+            <p class="feat-body-text">
+              블록이 떨어질 위치를 투명하게 미리 표시해<br>
+              정확한 배치를 도와줍니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="md-card feat-card">
+          <div class="feat-icon-wrap">🎵</div>
+          <div class="feat-content">
+            <div class="feat-title">배경음악</div>
+            <p class="feat-body-text">
+              클래식 Korobeiniki 테마를<br>
+              Web Audio API 8비트 사운드로 내장.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
